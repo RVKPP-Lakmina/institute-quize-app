@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "outDir": "dist",
+    "rootDir": ".",
+    "module": "commonjs",
+    "target": "es2017",
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "noEmit": false,
+    "isolatedModules": false
+  },
+  "include": ["server.ts", "lib/**/*.ts"],
+  "exclude": ["node_modules", ".next"]
+}
